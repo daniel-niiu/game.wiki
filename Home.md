@@ -23,25 +23,25 @@ The image above shows the game flow. The player starts the program and it will d
 
 ## 5. Gameplay
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300">
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300"></p>
 
 **Snake** is a simple game where player maneuvers a line that increases in length as the game goes, with the line being the primary obstacle. Player controls a snake object (in most gameplay) on a bordered plane and player is to maneuver the snake to eat all apples. The goal of the game is to eat as many apples as possible while length of the snake increase as it eats the apples. However, the game will end immediately if the object were to hit against edge of the board or hit against its own body. While eating the apples, the snake must also slip into any available space in the bordered plane. 
 
 Player maneuver the object by pressing up, down, left or right. Each action will move the object by one grid. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/volume.png" width="300">
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/volume.png" width="300"></p>
 
 Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/score.png" width="300">
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/score.png" width="300"></p>
 
 Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/setting.png" width="300">
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/setting.png" width="300"></p>
 
 On setting, player have the option to choose from a selection of fruits, objects, color of object, trophies and bordered planes. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="300">
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="300"></p>
 
 Random options can also be selected by clicking on the dice that is placed next to "Play".
 
