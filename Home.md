@@ -24,6 +24,7 @@ The title of this game is **Snake**. Below are the details of each team member.
 
 Player manoeuver the object by pressing up, down, left or right. Each action will move the object by one grid. Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
+<img src="images/score.jpg">
 Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
 
 On setting, player have the option to choose from a selection of fruits, objects, colour of object, trophies and bordered planes. Random options can also be selected by clicking on the dice that is placed next to "Play".
