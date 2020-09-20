@@ -41,7 +41,7 @@ Player can keep track of their current score and past highest score on the upper
 
 On setting, player have the option to choose from a selection of fruits, objects, color of object, trophies and bordered planes. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="300">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="250">
 
 Random options can also be selected by clicking on the dice that is placed next to "Play".
 
