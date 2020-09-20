@@ -23,7 +23,7 @@ The image above shows the game flow. The player starts the program and it will d
 
 ## 5. Gameplay
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="250">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300">
 
 **Snake** is a simple game where player maneuvers a line that increases in length as the game goes, with the line being the primary obstacle. Player controls a snake object (in most gameplay) on a bordered plane and player is to maneuver the snake to eat all apples. The goal of the game is to eat as many apples as possible while length of the snake increase as it eats the apples. However, the game will end immediately if the object were to hit against edge of the board or hit against its own body. While eating the apples, the snake must also slip into any available space in the bordered plane. 
 
