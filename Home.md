@@ -13,26 +13,33 @@ The title of this game is **Snake**. Below are the details of each team member.
 **Snake** is a video game concept where a player controls a snake-like creature within a grid. The player has to attempt to eat items by running into them with the head of the snake and grows in length, thereby increases the difficulty of the game. The video game concept dates back to the early years with different versions for each platform. The visual and audio style also varies according to each version.
 
 ## 3. Game Screens and Flow
---
+The image above shows the game flow. The player starts the program and it will display the main menu which the player has to select the _Play_ button to play or the _Settings_ button to customize the game settings. In the settings, the player can customize the game mode, the food appearance, the game speed, the grid size and the snake color. If the game is over, the player will be redirect to the main menu to view their score and high score. If the player chooses to quit at any time, the program will stop.
 
 ## 4. User Interface
 --
 
 ## 5. Gameplay
+
 <img src="images/Picture1.png">
+
 **Snake** is a simple game where player maneuvers a line that increases in length as the game goes, with the line being the primary obstacle. Player controls a snake object (in most gameplay) on a bordered plane and player is to maneuver the snake to eat all apples. The goal of the game is to eat as many apples as possible while length of the snake increase as it eats the apples. However, the game will end immediately if the object were to hit against edge of the board or hit against its own body. While eating the apples, the snake must also slip into any available space in the bordered plane. 
 
 Player maneuver the object by pressing up, down, left or right. Each action will move the object by one grid. 
 
 <img src="volume.png">
+
 Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
 <img src="images/score.png">
+
 Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
 
 <img src="images/setting.png">
-On setting, player have the option to choose from a selection of fruits, objects, colour of object, trophies and bordered planes. 
+
+On setting, player have the option to choose from a selection of fruits, objects, color of object, trophies and bordered planes. 
+
 <img src="images/selection.png">
+
 Random options can also be selected by clicking on the dice that is placed next to "Play".
 
 
