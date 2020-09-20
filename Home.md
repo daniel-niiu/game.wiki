@@ -29,7 +29,7 @@ The image above shows the game flow. The player starts the program and it will d
 
 Player maneuver the object by pressing up, down, left or right. Each action will move the object by one grid. 
 
-![](images/volume.jpg)
+![](images/volume.png)
 
 Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
