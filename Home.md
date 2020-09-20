@@ -29,19 +29,19 @@ The image above shows the game flow. The player starts the program and it will d
 
 Player maneuver the object by pressing up, down, left or right. Each action will move the object by one grid. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/volume.png" width="200">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/volume.png" width="300">
 
 Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/score.png" width="250">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/score.png" width="300">
 
 Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/setting.png" width="250">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/setting.png" width="300">
 
 On setting, player have the option to choose from a selection of fruits, objects, color of object, trophies and bordered planes. 
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="250">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/selection.png" width="300">
 
 Random options can also be selected by clicking on the dice that is placed next to "Play".
 
