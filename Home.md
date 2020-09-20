@@ -7,7 +7,7 @@ The title of this game is **Snake**. Below are the details of each team member.
 |---|---|---|---|---|
 |L|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel1.jpg" width="150">|
 |1|Gillian Tan Yan Ci|101210020|Cybersecurity|-|
-|2|Nurliyana Binti Hashim|101219441|-|-|
+|2|Nurliyana Binti Hashim|101219441|Data Science|-|
 
 ## 2. Overview of the Gameplay
 **Snake** is a video game concept where a player controls a snake-like creature within a grid. The player has to attempt to eat items by running into them with the head of the snake and grows in length, thereby increases the difficulty of the game. The video game concept dates back to the early years with different versions for each platform. The visual and audio style also varies according to each version.
