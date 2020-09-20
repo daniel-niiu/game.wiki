@@ -6,7 +6,7 @@ The title of this game is **Snake**. Below are the details of each team member.
 |No.|Name|Student ID|Major|Photo|
 |---|---|---|---|---|
 |L|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel.jpg" width="120">|
-|1|Gillian Tan Yan Ci|101210020|Cybersecurity|-|
+|1|Gillian Tan Yan Ci|101210020|Cybersecurity|<img src="https://github.com/daniel-niiu/game/blob/master/images/gillian.jpg" width="120">|
 |2|Nurliyana Binti Hashim|101219441|Data Science|-|
 
 ## 2. Overview of the Gameplay
