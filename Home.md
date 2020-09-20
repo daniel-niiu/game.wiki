@@ -21,6 +21,8 @@ The title of this game is **Snake**. Below are the details of each team member.
 ## 5. Gameplay
 "Snake" is a simple game where player manoeuvers a line that increases in length as the game goes, with the line being the primary obstacle. Player controls a snake object(in most gameplay) on a bordered plane and player is to manoeuver the snake to eat all apples. The goal of the game is to eat as many apples as possible while length of the snake increase as it eats the apples. However, the game is to end if object were to hit against edge of the board or hit against its own body. While eating the apples, the snake must also slip into any available space in the bordered plane. 
 
-Player manoeuver the object by pressing up, down, left or right. Each action will move the object by one grid.
+Player manoeuver the object by pressing up, down, left or right. Each action will move the object by one grid. Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
+
+Player have the option to choose from a selection of fruits, objects, colour of object, trophies and bordered planes. 
 ## 6. Assets
 --
