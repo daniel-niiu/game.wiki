@@ -33,15 +33,15 @@ Player maneuver the object by pressing up, down, left or right. Each action will
 
 Each move made is followed by a sound effect. Each movement will have different sound effect. Player have the option to mute the sound effect.
 
-<img src="images/score.png">
+<img src="images/score.jpg">
 
 Player can keep track of their current score and past highest score on the upper left corner of the game. Apple displaying the current score, the trophy displaying past highest score. 
 
-<img src="images/setting.png">
+<img src="images/setting.jpg">
 
 On setting, player have the option to choose from a selection of fruits, objects, color of object, trophies and bordered planes. 
 
-<img src="images/selection.png">
+<img src="images/selection.jpg">
 
 Random options can also be selected by clicking on the dice that is placed next to "Play".
 
