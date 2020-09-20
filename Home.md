@@ -13,6 +13,9 @@ The title of this game is **Snake**. Below are the details of each team member.
 **Snake** is a video game concept where a player controls a snake-like creature within a grid. The player has to attempt to eat items by running into them with the head of the snake and grows in length, thereby increases the difficulty of the game. The video game concept dates back to the early years with different versions for each platform. The visual and audio style also varies according to each version.
 
 ## 3. Game Screens and Flow
+
+<img src="images/gameflow.png">
+
 The image above shows the game flow. The player starts the program and it will display the main menu which the player has to select the _Play_ button to play or the _Settings_ button to customize the game settings. In the settings, the player can customize the game mode, the food appearance, the game speed, the grid size and the snake color. If the game is over, the player will be redirect to the main menu to view their score and high score. If the player chooses to quit at any time, the program will stop.
 
 ## 4. User Interface
