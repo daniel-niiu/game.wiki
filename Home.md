@@ -5,7 +5,7 @@ The title of this game is **Snake**. Below are the details of each team member.
 
 |No.|Name|Student ID|Major|Photo|
 |---|---|---|---|---|
-|L|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel.jpg" width="150">|
+|L|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel1.jpg" width="150">|
 |1|Gillian Tan Yan Ci|101210020|Cybersecurity|-|
 |2|Nurliyana Binti Hashim|101219441|-|-|
 
@@ -14,7 +14,7 @@ The title of this game is **Snake**. Below are the details of each team member.
 
 ## 3. Game Screens and Flow
 
-<img src="https://github.com/daniel-niiu/game/blob/master/images/gameflow.png" width="300">
+<img src="https://github.com/daniel-niiu/game/blob/master/images/gameflow1.png" width="300">
 
 The image above shows the game flow. The player starts the program and it will display the main menu which the player has to select the _Play_ button to play or the _Settings_ button to customize the game settings. In the settings, the player can customize the game mode, the food appearance, the game speed, the grid size and the snake color. If the game is over, the player will be redirect to the main menu to view their score and high score. If the player chooses to quit at any time, the program will stop.
 
