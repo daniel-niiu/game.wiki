@@ -47,4 +47,6 @@ Random options can also be selected by clicking on the dice that is placed next 
 
 
 ## 6. Assets
-* Sound of snake eating fruit
+* Sound of different move made by snake
+* Sound of snake hitting the edge of the board
+* Sound of fruit being eaten
