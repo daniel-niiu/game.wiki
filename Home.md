@@ -20,7 +20,7 @@ The image above shows the game flow. The player starts the program and it will d
 
 ## 4. User Interface
 When player starts to play the game for the first time, a keyboard control guide will pop up at the top-middle of the board game. This helps players to know how the game will be controlled.
-<p align="center"><img src="https://user-images.githubusercontent.com/41416128/94131471-8d719b80-fe90-11ea-98b1-00bcefafe851.PNG"></p>
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300"></p>
 
 ## 5. Gameplay
 
