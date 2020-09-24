@@ -50,3 +50,9 @@ Random options can also be selected by clicking on the dice that is placed next 
 * Sound of different move made by snake
 * Sound of snake hitting the edge of the board
 * Sound of fruit being eaten
+* Control keys image
+* Images of different colored snakes
+* Images of different fruits
+* Scores screen
+* Settings screen
+* Image of the board
