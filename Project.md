@@ -1,1 +1,1 @@
-## Welcome to the game - the project!
+# Welcome to the game - the project!
