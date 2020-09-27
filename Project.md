@@ -4,7 +4,14 @@
 This project is an incomplete project of a game which is a simple Snake Game. This project is an ongoing project and therefore will be updated in the future. This Snake Game involves controlling the "snake" which is seen as an asterisk symbol by pressing the the up, down, left and right arrow keys on the keyboard. The goal of the game is to score as many points by "eating" as many "food" by moving the snake towards the randomly placed food.
 
 ## Functional Issues
-There were a few issues that we encountered when running the program. Issues discovered are listed ad below:
+There were a few issues that we encountered when running the program. Issues discovered are listed as below:
+* Background color of the program should be more striking or noticeable and contrasts with the snake.
+* Color of cursor should be more consistent.
+* The speed of the movement should be decreased as it moves a it too fast.
+* The snake symbol should appear bigger and more noticeable.
+* A visible border line should be added to mimic a real board game.
+* A scoreboard should be added to keep track of the scores.
+* The grid size of the snake movement should be decreased. 
 
 ## Code Works and Flow
 --
