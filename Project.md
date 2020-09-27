@@ -1,10 +1,10 @@
 # Welcome to the game - the project!
 
 ## Project Details
---
+This project is an incomplete project of a game which is a Snake Game.
 
 ## Functional Issues
---
+
 
 ## Code Works and Flow
 --
