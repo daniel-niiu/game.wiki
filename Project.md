@@ -14,6 +14,6 @@ There were a few issues that we encountered when running the program. Issues dis
 * The grid size of the snake movement should be decreased. 
 
 ## Code Works and Flow
---
+When the program is being run, the Console.WriteLine method will display a message asking player to press any key to continue. The Console.ReadKey method will then read the player's input and starts the game. Data type char was used to display the snake in this case, the asterisk symbol was used. This program uses a do-while loop to navigate the snake to it's desired position. As discussed, the flow of the codes seems logical and may need a few adjustments for improvement.
 
 _(Meetings are conducted in [Slack](https://app.slack.com/client/T01B7CV1XNH/C01BAFFQ9S6) with [Trello](https://trello.com/b/lcDr50rH/ringgit-kia) as task manager and [Toggl](https://track.toggl.com/timer) as stopwatch.)_
