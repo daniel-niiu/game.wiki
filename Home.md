@@ -22,7 +22,8 @@ The image above shows the game flow. The player starts the program and it will d
 
 <p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300"></p>
 
-When player starts to play the game for the first time, a keyboard control guide will pop up at the top-middle of the board game. This helps players to know how the game will be controlled.
+When player starts to play the game for the first time, a keyboard control guide will pop up at the top-middle of the board game. This helps players to know how the game will be controlled. As seen in the image above, there are visible grids on the game board. This design helps players to navigate the snake easier with more precise calculations on when they should change the direction of the snake.
+
 
 ## 5. Gameplay
 
