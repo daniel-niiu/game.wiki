@@ -22,8 +22,19 @@ The image above shows the game flow. The player starts the program and it will d
 
 <p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/Picture1.png" width="300"></p>
 
-When player starts to play the game for the first time, a keyboard control guide will pop up at the top-middle of the board game. This helps players to know how the game will be controlled. As seen in the image above, there are visible grids on the game board. This design helps players to navigate the snake easier with more precise calculations on when they should change the direction of the snake.
+When player starts to play the game for the first time, a keyboard control guide will pop up at the top-middle of the board game. This helps players to know how the game will be controlled. As seen in the image above, there are visible grids on the game board. This design helps players to navigate the snake easier with more precise calculations on when they should change the direction of the snake. When the player starts to play and control the snake, for each turn the snake would produce different sounds. Before the player can begin playing, a screen displaying previous scores and high scores will be displayed.
 
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/pic4.PNG" width="300"></p>
+
+The picture above shows the movement of the snake as it approaches its target. This helps player indicate that they are in the right path and would be able to score a point. Upon successfully eating the apple the snake would produce a sound specific for this action only.
+
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/pic5.PNG" width="300"></p>
+
+When player fails to change the direction of the snake, the snake will then change it's image to hitting the border indicating that the player has lost the game. Just like the other actions, this particular action also produces a sound.
+
+<p align="center"><img src="https://github.com/daniel-niiu/game/blob/master/images/pic3.PNG" width="300"></p>
+
+After the game is done, a small window displaying the current score and highest score will pop up. At the bottom of the the mini window has a "Play" button if the player chooses to play again and beside the "Play" button is the settings button where players can modify the game to their liking by changing the speed of the snake, appearance of the snake and even the fruits.
 
 ## 5. Gameplay
 
