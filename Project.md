@@ -16,26 +16,37 @@ There were a few issues that we encountered when running the program. Issues dis
 ## Code Works and Flow
 When the program is being run, the Console.WriteLine method will display a message asking player to press any key to continue. The Console.ReadKey method will then read the player's input and starts the game. Data type char was used to display the snake in this case, the asterisk symbol was used. This program uses a do-while loop to navigate the snake to it's desired position. As discussed, the flow of the codes seems logical and may need a few adjustments for improvement.
 
-## Project Tasks Distribution
-Gillian:
+## Project Core Tasks Distribution
+**Gillian**:
 - Increase the initial and after-food length of the snake.
 - Add food at random position in the game without overlap.
-- Modify background color for clear visual game interface.
-- Modify food color for clear visual game interface.
 
-Nurliyana:
+**Nurliyana**:
 - Set winning requirement for the game.
 - Add obstacles at random position in the game without overlap.
-- Increase the speed of snake movement in the game.
-- Decrease the size of grid for snake movement in the game.
 
-Daniel:
+**Daniel**:
 - Add scores and display achievements on top corner of the window.
 - Display "Game Over" screen and the score when the game ends.
-- Show visible border line in the game as obstacles.
-- End the game when the snake hits the border line.
 
-Mohamad:
+**Mohamad**:
 - Change the food location after a specific time/interval.
+
+## Project Extra Tasks Distribution
+**Gillian**:
+- Fine tuning of the game design
+- Design an in-game scoreboard
+
+**Nurliyana**:
+- Design an in-game help page
+- Add more lives to the snake
+
+**Daniel**:
+- Design an in-game main menu
+- Design a visible border line
+
+**Mohamad**:
+- Design an in-game difficulty mode
+- Design a special food for the snake
 
 _(Meetings are conducted in [Slack](https://app.slack.com/client/T01B7CV1XNH/C01BAFFQ9S6) with [Trello](https://trello.com/b/lcDr50rH/ringgit-kia) as task manager and [Toggl](https://track.toggl.com/timer) as stopwatch.)_
