@@ -5,10 +5,10 @@ The title of this game is **Snake**. Below are the details of each team member.
 
 |No.|Name|Student ID|Major|Photo|
 |---|---|---|---|---|
-|L|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel.jpg" width="120">|
-|1|Gillian Tan Yan Ci|101210020|Cybersecurity|<img src="https://github.com/daniel-niiu/game/blob/master/images/gillian.jpg" width="120">|
-|2|Nurliyana Binti Hashim|101219441|Data Science|<img src="https://github.com/daniel-niiu/game/blob/master/images/lily.jpg" width="120">|
-|3|Mohamad Ashraf Semida Moawad|101233043|Cybersecurity|-|
+|1|Daniel Tang Jie Ren|100087993|Software Development|<img src="https://github.com/daniel-niiu/game/blob/master/images/daniel.jpg" width="120">|
+|2|Gillian Tan Yan Ci|101210020|Cybersecurity|<img src="https://github.com/daniel-niiu/game/blob/master/images/gillian.jpg" width="120">|
+|3|Nurliyana Binti Hashim|101219441|Data Science|<img src="https://github.com/daniel-niiu/game/blob/master/images/lily.jpg" width="120">|
+|4|Mohamad Ashraf Semida Moawad|101233043|Cybersecurity|-|
 
 ## 2. Overview of the Gameplay
 **Snake** is a video game concept where a player controls a snake-like creature within a grid. The player has to attempt to eat items by running into them with the head of the snake and grows in length, thereby increases the difficulty of the game. The video game concept dates back to the early years with different versions for each platform. The visual and audio style also varies according to each version.
