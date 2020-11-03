@@ -34,19 +34,19 @@ When the program is being run, the Console.WriteLine method will display a messa
 
 ## Project Extra Tasks Distribution
 **Gillian**:
-- Fine tuning with sound effects
-- Design an in-game scoreboard
+- Fine tuning with sound effects.
+- Design an in-game scoreboard.
 
 **Nurliyana**:
-- Design an in-game help page
-- Add more lives to the snake
+- Design an in-game help page.
+- Add more lives to the snake.
 
 **Daniel**:
-- Design an in-game main menu
-- Design a visible border line
+- Design an in-game main menu.
+- Design a visible border line.
 
 **Mohamad**:
-- Design an in-game difficulty mode
-- Design a special food for the snake
+- Design an in-game difficulty mode.
+- Design a special food for the snake.
 
 _(Meetings are conducted in [Slack](https://app.slack.com/client/T01B7CV1XNH/C01BAFFQ9S6) with [Trello](https://trello.com/b/lcDr50rH/ringgit-kia) as task manager and [Toggl](https://track.toggl.com/timer) as stopwatch.)_
