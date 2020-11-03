@@ -34,7 +34,7 @@ When the program is being run, the Console.WriteLine method will display a messa
 
 ## Project Extra Tasks Distribution
 **Gillian**:
-- Fine tuning of the game design
+- Fine tuning with sound effects
 - Design an in-game scoreboard
 
 **Nurliyana**:
